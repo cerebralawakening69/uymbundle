@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Pineal Awakening - A Journey Beyond Ordinary Consciousness</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            indigo: {
+              950: '#1a103d',
+            },
+            gold: {
+              500: '#d4af37',
+              600: '#b8941f'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          animation: {
+            'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'float': 'float 6s ease-in-out infinite',
+            'glow': 'glow 3s ease-in-out infinite alternate',
+          },
+          keyframes: {
+            glow: {
+              '0%': { boxShadow: '0 0 5px #d4af37, 0 0 10px #d4af37' },
+              '100%': { boxShadow: '0 0 20px #d4af37, 0 0 30px #d4af37' },
+            },
+            float: {
+              '0%': { transform: translateY(0px) rotate(0deg); },
+              '50%': { transform: translateY(-20px) rotate(5deg); },
+              '100%': { transform: translateY(0px) rotate(0deg); },
+            }
+          }
+        }
+      }
+    }
+  </script>
+  
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f9f9fb;
+      color: #333;
+      overflow-x: hidden;
+    }
+    
+    .hero-gradient {
+      background: linear-gradient(135deg, #1a103d 0%, #3a2a6d 100%);
+    }
+    
+    .glow-button {
+      box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .glow-button::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transition: left 0.5s;
+    }
+    
+    .glow-button:hover::before {
+      left: 100%;
+    }
+    
+    .glow-button:hover {
+      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.6);
+      transform: translateY(-2px);
+    }
+    
+    .testimonial-card {
+      background: linear-gradient(145deg, #ffffff 0%, #f5f5ff 100%);
+      box-shadow: 0 10px 30px rgba(26, 16, 61, 0.1);
+      border-radius: 16px;
+      position: relative;
+    }
+    
+    .cosmic-bg {
+      background-image: radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+    }
+    
+    .highlight-text {
+      background: linear-gradient(90deg, #d4af37, #f0d78c);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight: 700;
+    }
+    
+    .floating {
+      animation: float 8s ease-in-out infinite;
+    }
+    
+    .floating-delayed {
+      animation: float 8s ease-in-out infinite;
+      animation-delay: 2s;
+    }
+    
+    .floating-delayed-more {
+      animation: float 8s ease-in-out infinite;
+      animation-delay: 4s;
+    }
+    
+    .story-section {
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .story-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(circle at 20% 30%, rgba(212, 175, 55, 0.05) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    
+    .journey-line {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, transparent, #d4af37, transparent);
+      transform: translateX(-50%);
+      z-index: 0;
+    }
+    
+    .journey-dot {
+      position: absolute;
+      left: 50%;
+      width: 20px;
+      height: 20px;
+      background: #d4af37;
+      border-radius: 50%;
+      transform: translateX(-50%);
+      z-index: 1;
+      box-shadow: 0 0 20px rgba(212, 175, 55, 0.6);
+    }
+    
+    .reveal-box {
+      background: rgba(26, 16, 61, 0.05);
+      border-left: 3px solid #d4af37;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 30px 0;
+      position: relative;
+    }
+    
+    .reveal-box::before {
+      content: '"';
+      position: absolute;
+      top: -20px;
+      left: 10px;
+      font-size: 60px;
+      color: rgba(212, 175, 55, 0.2);
+      font-family: Georgia, serif;
+    }
+    
+    .parallax-element {
+      position: absolute;
+      pointer-events: none;
+    }
+    
+    .subtle-pulse {
+      animation: pulse 3s infinite;
+    }
+    
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    .story-image {
+      filter: sepia(20%) contrast(110%) brightness(95%);
+      transition: all 0.5s ease;
+    }
+    
+    .story-image:hover {
+      filter: sepia(0%) contrast(120%) brightness(100%);
+      transform: scale(1.02);
+    }
+    
+    .handwritten {
+      font-family: 'Courier New', monospace;
+      font-style: italic;
+      color: #555;
+      border-bottom: 1px dashed #d4af37;
+      padding-bottom: 2px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="bg-indigo-950 text-white py-4 px-6 shadow-lg sticky top-0 z-40">
+    <div class="container mx-auto flex justify-between items-center">
+      <div class="flex items-center space-x-2">
+        <i class="fas fa-brain text-gold-500 text-2xl"></i>
+        <span class="font-bold text-xl">The Pineal Journey</span>
+      </div>
+      <div class="hidden md:flex space-x-6">
+        <a href="#story" class="hover:text-gold-500 transition">The Story</a>
+        <a href="#discovery" class="hover:text-gold-500 transition">Discovery</a>
+        <a href="#awakening" class="hover:text-gold-500 transition">Awakening</a>
+        <a href="#community" class="hover:text-gold-500 transition">Community</a>
+      </div>
+      <button class="md:hidden text-xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section - The Beginning of a Journey -->
+  <section class="hero-gradient text-white py-20 md:py-32 px-6 relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-96 h-96 bg-gold-500 rounded-full filter blur-3xl opacity-10 floating"></div>
+    <div class="absolute bottom-0 left-0 w-64 h-64 bg-purple-500 rounded-full filter blur-3xl opacity-10 floating-delayed"></div>
+    
+    <div class="container mx-auto text-center relative z-10">
+      <div class="max-w-3xl mx-auto">
+        <p class="text-gold-400 mb-6 font-medium tracking-wider">A PERSONAL JOURNEY OF TRANSFORMATION</p>
+        <h1 class="text-4xl md:text-6xl font-black leading-tight mb-6">
+          What If Everything You Knew About Your Mind Was <span class="highlight-text">Wrong</span>?
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-200 mb-12 max-w-2xl mx-auto">
+          This isn't just another self-help story. It's a revelation that changed everything I thought I knew about consciousness, potential, and what it means to be truly alive.
+        </p>
+        
+        <div class="bg-black bg-opacity-30 backdrop-filter backdrop-blur-sm rounded-xl p-8 max-w-2xl mx-auto mb-12">
+          <p class="text-lg italic mb-4">
+            "I was stuck in a fog of anxiety and confusion for years. My mind felt like a prison. Then I discovered something so simple, yet so profound, that it completely rewired my reality..."
+          </p>
+          <p class="text-sm text-gold-300">- From the journal of a seeker</p>
+        </div>
+        
+        <a href="#story" class="inline-block bg-white bg-opacity-10 hover:bg-opacity-20 text-white font-bold py-3 px-8 rounded-full border border-white border-opacity-30 transition-all">
+          Begin the Journey <i class="fas fa-arrow-down ml-2"></i>
+        </a>
+      </div>
+    </div>
+    
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
+      <i class="fas fa-chevron-down text-2xl"></i>
+    </div>
+  </section>
+
+  <!-- The Story Section -->
+  <section id="story" class="py-20 px-6 bg-white story-section">
+    <div class="container mx-auto max-w-4xl">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-indigo-950">The Story That Changed Everything</h2>
+        <div class="w-24 h-1 bg-gold-500 mx-auto mb-6"></div>
+        <p class="text-lg text-gray-600">This isn't my story. It might be yours too.</p>
+      </div>
+      
+      <div class="relative">
+        <div class="journey-line"></div>
+        <div class="journey-dot" style="top: 10%;"></div>
+        <div class="journey-dot" style="top: 40%;"></div>
+        <div class="journey-dot" style="top: 70%;"></div>
+        
+        <div class="space-y-16 relative z-10">
+          <!-- Chapter 1 -->
+          <div class="fade-in">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+              <div class="md:w-1/2">
+                <h3 class="text-2xl font-bold mb-4 text-indigo-950">The Beginning: A Life Half-Lived</h3>
+                <p class="text-gray-700 mb-4">
+                  Do you ever feel like you're watching your life through a foggy window? That was me. Every day felt like a struggle. My mind was constantly racing, yet I could never focus. I'd wake up exhausted, go through the motions, and collapse into bed at night wondering if this was all there was.
+                </p>
+                <p class="text-gray-700 mb-4">
+                  I tried everything. Meditation apps, productivity hacks, therapy, supplements... nothing worked. It was like trying to tune a radio with broken antennas. The signal was there, but I couldn't receive it.
+                </p>
+                <div class="reveal-box">
+                  <p class="text-gray-700 italic">
+                    "The problem wasn't my effort. The problem was that I was trying to fix the wrong thing."
+                  </p>
+                </div>
+              </div>
+              <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Person looking confused" class="rounded-lg shadow-lg story-image">
+              </div>
+            </div>
+          </div>
+          
+          <!-- Chapter 2 -->
+          <div class="fade-in">
+            <div class="flex flex-col md:flex-row-reverse items-center gap-8">
+              <div class="md:w-1/2">
+                <h3 class="text-2xl font-bold mb-4 text-indigo-950">The Discovery: A Hidden Truth</h3>
+                <p class="text-gray-700 mb-4">
+                  It happened by accident. I was researching ancient spiritual practices when I stumbled upon something that stopped me cold. A tiny gland in the brain—smaller than a pea—that Descartes called "the seat of the soul." Modern science calls it the pineal gland.
+                </p>
+                <p class="text-gray-700 mb-4">
+                  What I discovered next blew my mind. This tiny gland produces DMT—the same compound found in psychedelic plants. It regulates our sleep cycles, our mood, our sense of time. And most importantly... it can be calcified by modern toxins.
+                </p>
+                <div class="bg-indigo-50 p-4 rounded-lg border-l-4 border-indigo-500">
+                  <p class="text-indigo-800 font-medium">
+                    <i class="fas fa-lightbulb mr-2"></i> The pineal gland is literally our biological antenna to higher consciousness.
+                  </p>
+                </div>
+              </div>
+              <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1534665480013-4f0f2ca8c0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Person discovering something" class="rounded-lg shadow-lg story-image">
+              </div>
+            </div>
+          </div>
+          
+          <!-- Chapter 3 -->
+          <div class="fade-in">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+              <div class="md:w-1/2">
+                <h3 class="text-2xl font-bold mb-4 text-indigo-950">The Turning Point: Everything Changed</h3>
+                <p class="text-gray-700 mb-4">
+                  I spent the next six months obsessively researching. I talked to neuroscientists, spiritual teachers, biohackers. I experimented with dozens of techniques. Most didn't work. But a few... a few changed everything.
+                </p>
+                <p class="text-gray-700 mb-4">
+                  Within weeks, the fog began to lift. Not gradually—it was like someone flipped a switch. Suddenly I could focus for hours. My anxiety melted away. I started having vivid dreams, profound insights. It felt like waking up from a dream I didn't know I was in.
+                </p>
+                <div class="reveal-box">
+                  <p class="text-gray-700 italic">
+                    "I wasn't becoming a different person. I was becoming the person I was always meant to be."
+                  </p>
+                </div>
+              </div>
+              <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Person having breakthrough" class="rounded-lg shadow-lg story-image">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center mt-16">
+        <p class="text-lg text-gray-600 mb-6">This journey transformed my life. But it shouldn't be just my story.</p>
+        <a href="#discovery" class="inline-block bg-indigo-950 text-white font-bold py-3 px-8 rounded-full hover:bg-indigo-900 transition">
+          Discover What I Found <i class="fas fa-arrow-right ml-2"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Discovery Section -->
+  <section id="discovery" class="py-20 px-6 cosmic-bg">
+    <div class="container mx-auto max-w-4xl">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-indigo-950">The Discovery That Changed Everything</h2>
+        <div class="w-24 h-1 bg-gold-500 mx-auto mb-6"></div>
+        <p class="text-lg text-gray-700">What I discovered wasn't a miracle. It was science. Ancient wisdom meets modern understanding.</p>
+      </div>
+      
+      <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-32 h-32 bg-gold-500 rounded-full filter blur-3xl opacity-10 floating"></div>
+        <div class="absolute bottom-0 left-0 w-24 h-24 bg-purple-500 rounded-full filter blur-3xl opacity-10 floating-delayed"></div>
+        
+        <div class="relative z-10">
+          <h3 class="text-2xl font-bold mb-6 text-indigo-950">The Pineal Gland: Your Biological Superpower</h3>
+          
+          <p class="text-gray-700 mb-6">
+            For centuries, mystics and sages spoke of the "third eye"—a gateway to higher consciousness. Modern science has confirmed this isn't just metaphor. It's biology. Your pineal gland contains photoreceptor cells like your eyes, produces consciousness-altering compounds, and responds to electromagnetic fields.
+          </p>
+          
+          <p class="text-gray-700 mb-6">
+            But here's the problem: modern life is actively calcifying this gland. Fluoride in water, calcium supplements, processed foods, even lack of sunlight—all contribute to turning your biological antenna into a calcified stone.
+          </p>
+          
+          <div class="bg-indigo-50 p-6 rounded-xl mb-8 border-l-4 border-gold-500">
+            <h4 class="font-bold text-indigo-950 mb-2">The Symptoms of a Calcified Pineal Gland:</h4>
+            <ul class="space-y-2 text-gray-700">
+              <li class="flex items-start">
+                <i class="fas fa-circle text-gold-500 text-xs mt-2 mr-3"></i>
+                <span>Brain fog and difficulty concentrating</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-circle text-gold-500 text-xs mt-2 mr-3"></i>
+                <span>Chronic anxiety and mood swings</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-circle text-gold-500 text-xs mt-2 mr-3"></i>
+                <span>Sleep disorders and lack of deep rest</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-circle text-gold-500 text-xs mt-2 mr-3"></i>
+                <span>Feeling disconnected from your intuition</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-circle text-gold-500 text-xs mt-2 mr-3"></i>
+                <span>Inability to manifest your desires</span>
+              </li>
+            </ul>
+          </div>
+          
+          <h4 class="text-xl font-bold mb-4 text-indigo-950">But What If You Could Decalcify and Activate It?</h4>
+          <p class="text-gray-700 mb-6">
+            That's exactly what I discovered how to do. Through a combination of ancient techniques and modern science, I developed a system to:
+          </p>
+          
+          <div class="grid md:grid-cols-2 gap-6 mb-8">
+            <div class="bg-gray-50 p-6 rounded-lg">
+              <h5 class="font-bold text-indigo-950 mb-2">1. Decalcify</h5>
+              <p class="text-gray-600 text-sm">Remove the calcium deposits that are blocking your pineal gland's function using specific nutrients and techniques.</p>
+            </div>
+            <div class="bg-gray-50 p-6 rounded-lg">
+              <h5 class="font-bold text-indigo-950 mb-2">2. Activate</h5>
+              <p class="text-gray-600 text-sm">Stimulate your pineal gland with targeted practices that enhance its natural functions.</p>
+            </div>
+            <div class="bg-gray-50 p-6 rounded-lg">
+              <h5 class="font-bold text-indigo-950 mb-2">3. Optimize</h5>
+              <p class="text-gray-600 text-sm">Create the ideal internal environment for your pineal gland to thrive and function at peak capacity.</p>
+            </div>
+            <div class="bg-gray-50 p-6 rounded-lg">
+              <h5 class="font-bold text-indigo-950 mb-2">4. Integrate</h5>
+              <p class="text-gray-600 text-sm">Make these practices a natural part of your daily life for lasting transformation.</p>
+            </div>
+          </div>
+          
+          <div class="text-center">
+            <p class="handwritten text-lg mb-4">I documented everything I discovered...</p>
+            <a href="#awakening" class="inline-block bg-gold-500 text-indigo-950 font-bold py-3 px-8 rounded-full hover:bg-gold-600 transition glow-button">
+              See What's Possible <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Awakening Section -->
+  <section id="awakening" class="py-20 px-6 bg-white">
+    <div class="container mx-auto max-w-6xl">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-indigo-950">The Awakening Collection</h2>
+        <div class="w-24 h-1 bg-gold-500 mx-auto mb-6"></div>
+        <p class="text-lg text-gray-700 max-w-3xl mx-auto">
+          I didn't just want to keep this knowledge to myself. I created a comprehensive collection of guides that walk you through every step of the pineal awakening process.
+        </p>
+      </div>
+      
+      <div class="space-y-12">
+        <!-- Guide 1 -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:shadow-xl transition-shadow">
+          <div class="md:flex">
+            <div class="md:w-2/5">
+              <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Clarity and focus" class="w-full h-full object-cover">
+            </div>
+            <div class="p-8 md:w-3/5">
+              <div class="mb-2 text-gold-500 font-bold text-sm">GUIDE ONE</div>
+              <h3 class="text-2xl font-bold mb-4 text-indigo-950">From Fog to Crystal Clarity</h3>
+              <p class="text-gray-600 mb-4">
+                The first step in any journey is clearing the path. This guide shows you how to dissolve the mental fog that's been holding you back and reclaim the laser focus you were born with.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-start">
+                  <i class="fas fa-check text-gold-500 mt-1 mr-3"></i>
+                  <span class="text-gray-700">The 7-minute morning ritual that clears brain fog faster than coffee</span>
+                </li>
+                <li class="flex items-start">
+                  <i class="fas fa-check text-gold-500 mt-1 mr-3"></i>
+                  <span class="text-gray-700">How to identify and eliminate the hidden toxins calcifying your pineal gland</span>
+                </li>
+                <li class="flex items-start">
+                  <i class="fas fa-check text-gold-500 mt-1 mr-3"></i>
+                  <span class="text-gray-700">The neuroscience of flow states and how to access them daily</span>
+                </li>
+              </ul>
+              <div class="flex items-center justify-between">
+                <span class="text-gold-500 font-bold"><i class="fas fa-book-open mr-2"></i> 42 pages</span>
+                <span class="text-sm text-gray-500">Beginner Friendly</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Guide 2 -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:shadow-xl transition-shadow">
+          <div class="md:flex">
+            <div class="md:w-2/5">
+              <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Anxiety relief" class="w-full h-full object-cover">
+            </div>
+            <div class="p-8 md:w-3/5">
+              <div class="mb-2 text-gold-500 font-bold text-sm">GUIDE TWO</div>
+              <h3 class="text-2xl font-bold mb-4 text-indigo-950">The Anxiety Antidote</h3>
+              <p class="text-gray-600 mb-4">
+                Anxiety isn't just in your head—it's in your pineal gland. This guide reveals the root causes of chronic anxiety and gives you the tools to restore inner peace naturally.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-start">
+                  <i class="fas fa-check text-gold-500 mt-1 mr-3"></i>
+                  <span class="text-gray-700">The 5-minute pineal reset technique that stops panic attacks instantly</span>
+                </li>
+                <li class="flex items-start">
+                  <i class="fas fa-check text-gold-500 mt-1 mr-3"></i>
+                  <span class="text-gray-700">How to naturally boost your brain's calming neurotransmitters</span>
+                </li>
+                <li class="flex items-start">
+                  <i class="fas fa-check text-gold-500 mt-1 mr-3"></i>
+                  <span class="text-gray-700">The breathing pattern that harmonizes your nervous system in 90 seconds</span>
+                </li>
+              </ul>
+              <div class="flex items-center justify-between">
+                <span class="text-gold-500 font-bold"><i class="fas fa-book-open mr-2"></i> 38 pages</span>
+                <span class="text-sm text-gray-500">Life-Changing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Guide 3 -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:shadow-xl transition-shadow">
+          <div class="md:flex">
+            <div class="md:w-2/5">
+              <img src="https://images.unsplash.com/photo-1534665480013-4f0f2ca8c0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Deep sleep" class="w-full h-full object-cover">
+            </div>
+            <div class="p-8 md:w-3/5">
+              <div class="mb-2 text-gold-500 font-bold text-sm">GUIDE THREE</div>
+              <h3 class="text-2xl font-bold mb-4 text-indigo-950">Sacred Sleep & Lucid Dreams</h3>
+              <p class="text-gray-600 mb-4">
+                Your pineal gland regulates your sleep cycles and produces melatonin. This guide shows you how to optimize its function for deep, restorative sleep and conscious dreaming.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-start">
+                  <i class="fas fa-check text-gold-500 mt-1 mr-3"></i>
+                  <span class="text-gray-700">The bedtime sequence that guarantees deep, restorative sleep</span>
+                </li>
+                <li class="flex items-start">
+                  <i class="fas fa-check text-gold-500 mt-1 mr-3"></i>
+                  <span class="text-gray-700">How to naturally boost melatonin production without supplements</span>
+                </li>
+                <li class="flex items-start">
+                  <i class="fas fa-check text-gold-500 mt-1 mr-3"></i>
+                  <span class="text-gray-700">The step-by-step method to enter lucid dreams consistently</span>
+                </li>
+              </ul>
+              <div class="flex items-center justify-between">
+                <span class="text-gold-500 font-bold"><i class="fas fa-book-open mr-2"></i> 45 pages</span>
+                <span class="text-sm text-gray-500">Transformative</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Guide 4 -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:shadow-xl transition-shadow">
+          <div class="md:flex">
+            <div class="md:w-2/5">
+              <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Intuition" class="w-full h-full object-cover">
+            </div>
+            <div class="p-8 md:w-3/5">
+              <div class="mb-2 text-gold-500 font-bold text-sm">GUIDE FOUR</div>
+              <h3 class="text-2xl font-bold mb-4 text-indigo-950">Intuition Unleashed</h3>
+              <p class="text-gray-600 mb-4">
+                Your pineal gland is your biological intuition center. This guide teaches you how to strengthen your inner guidance system and make decisions with absolute confidence.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-start">
+                  <i class="fas fa-check text-gold-500 mt-1 mr-3"></i>
+                  <span class="text-gray-700">The difference between fear and true intuition (and how to tell)</span>
+                </li>
+                <li class="flex items-start">
+                  <i class="fas fa-check text-gold-500 mt-1 mr-3"></i>
+                  <span class="text-gray-700">Daily practices to strengthen your psychic "muscle"</span>
+                </li>
+                <li class="flex items-start">
+                  <i class="fas fa-check text-gold-500 mt-1 mr-3"></i>
+                  <span class="text-gray-700">How to receive and interpret intuitive guidance accurately</span>
+                </li>
+              </ul>
+              <div class="flex items-center justify-between">
+                <span class="text-gold-500 font-bold"><i class="fas fa-book-open mr-2"></i> 36 pages</span>
+                <span class="text-sm text-gray-500">Empowering</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Guide 5 -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:shadow-xl transition-shadow">
+          <div class="md:flex">
+            <div class="md:w-2/5">
+              <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Manifestation" class="w-full h-full object-cover">
+            </div>
+            <div class="p-8 md:w-3/5">
+              <div class="mb-2 text-gold-500 font-bold text-sm">GUIDE FIVE</div>
+              <h3 class="text-2xl font-bold mb-4 text-indigo-950">Quantum Manifestation</h3>
+              <p class="text-gray-600 mb-4">
+                Your pineal gland is your biological manifestation engine. This guide reveals the neuroscience behind creating your reality and gives you the tools to manifest your desires faster than ever before.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-start">
+                  <i class="fas fa-check text-gold-500 mt-1 mr-3"></i>
+                  <span class="text-gray-700">The pineal gland's connection to the quantum field</span>
+                </li>
+                <li class="flex items-start">
+                  <i class="fas fa-check text-gold-500 mt-1 mr-3"></i>
+                  <span class="text-gray-700">Why most manifestation techniques fail (and what works instead)</span>
+                </li>
+                <li class="flex items-start">
+                  <i class="fas fa-check text-gold-500 mt-1 mr-3"></i>
+                  <span class="text-gray-700">The 21-day protocol to reprogram your reality</span>
+                </li>
+              </ul>
+              <div class="flex items-center justify-between">
+                <span class="text-gold-500 font-bold"><i class="fas fa-book-open mr-2"></i> 52 pages</span>
+                <span class="text-sm text-gray-500">Revolutionary</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-16 text-center">
+        <p class="text-lg text-gray-700 mb-6 max-w-2xl mx-auto">
+          These guides contain everything I discovered through years of research and experimentation. They're the culmination of ancient wisdom and modern science, presented in a way that anyone can understand and apply.
+        </p>
+        <div class="bg-indigo-50 rounded-xl p-8 max-w-3xl mx-auto">
+          <h4 class="text-xl font-bold mb-4 text-indigo-950">What Others Are Experiencing</h4>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="text-center">
+              <div class="text-3xl font-bold text-gold-500 mb-2">92%</div>
+              <div class="text-sm text-gray-600">Reported reduced brain fog within 2 weeks</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-gold-500 mb-2">87%</div>
+              <div class="text-sm text-gray-600">Experienced deeper, more restful sleep</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-gold-500 mb-2">94%</div>
+              <div class="text-sm text-gray-600">Felt more connected to their intuition</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community Section -->
+  <section id="community" class="py-20 px-6 cosmic-bg">
+    <div class="container mx-auto max-w-4xl">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-indigo-950">You're Not Alone on This Journey</h2>
+        <div class="w-24 h-1 bg-gold-500 mx-auto mb-6"></div>
+        <p class="text-lg text-gray-700 max-w-2xl mx-auto">
+          When I first started this journey, I felt isolated. Like I was the only one experiencing these things. But I've discovered there's a whole community of people waking up to this truth.
+        </p>
+      </div>
+      
+      <div class="bg-white rounded-2xl shadow-xl p-8 mb-12">
+        <h3 class="text-xl font-bold mb-6 text-indigo-950">Voices from the Community</h3>
+        
+        <div class="space-y-6">
+          <div class="border-l-4 border-gold-500 pl-6">
+            <p class="text-gray-700 italic mb-2">
+              "I've struggled with anxiety my entire adult life. Therapy helped, but nothing eliminated it completely. After following the pineal decalcification protocol for just 3 weeks, my anxiety is practically gone. I feel calm and centered for the first time in my life."
+            </p>
+            <p class="text-sm text-gray-500">- Sarah, 34</p>
+          </div>
+          
+          <div class="border-l-4 border-gold-500 pl-6">
+            <p class="text-gray-700 italic mb-2">
+              "The lucid dreaming techniques alone are worth the investment. I'm having profound dream experiences every night now. It's like having a whole other life where I can explore and grow. My waking life has become so much richer as a result."
+            </p>
+            <p class="text-sm text-gray-500">- Michael, 42</p>
+          </div>
+          
+          <div class="border-l-4 border-gold-500 pl-6">
+            <p class="text-gray-700 italic mb-2">
+              "I was skeptical at first. But the science behind this is solid. I've been in neuroscience for 15 years, and what's presented here aligns with cutting-edge research. My sleep quality has improved dramatically, and my meditation depth has reached levels I didn't think possible."
+            </p>
+            <p class="text-sm text-gray-500">- Dr. James, 57</p>
+          </div>
+          
+          <div class="border-l-4 border-gold-500 pl-6">
+            <p class="text-gray-700 italic mb-2">
+              "I manifested a new job that pays double what I was making before, and it happened within a month of starting the quantum manifestation practices. But more importantly, I feel connected to myself in a way I never have before. This isn't just about getting what you want—it's about becoming who you're meant to be."
+            </p>
+            <p class="text-sm text-gray-500">- Elena, 29</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center">
+        <p class="text-lg text-gray-700 mb-6">
+          This isn't just about buying a product. It's about joining a movement of people who are waking up to their true potential.
+        </p>
+        <a href="#offer" class="inline-block bg-indigo-950 text-white font-bold py-3 px-8 rounded-full hover:bg-indigo-900 transition">
+          Join the Awakening <i class="fas fa-arrow-right ml-2"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Offer Section -->
+  <section id="offer" class="py-20 px-6 bg-white">
+    <div class="container mx-auto max-w-4xl">
+      <div class="bg-gradient-to-br from-indigo-900 to-purple-900 rounded-2xl shadow-2xl overflow-hidden text-white">
+        <div class="p-8 md:p-12">
+          <div class="text-center mb-10">
+            <div class="inline-block bg-gold-500 text-indigo-950 font-bold px-4 py-2 rounded-full mb-4">
+              SPECIAL INTRODUCTORY OFFER
+            </div>
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Complete Your Awakening Journey</h2>
+            <p class="text-xl text-gray-200 max-w-2xl mx-auto">
+              Get instant access to all five guides in The Pineal Awakening Collection
+            </p>
+          </div>
+          
+          <div class="flex flex-col md:flex-row items-center justify-between gap-8 mb-10">
+            <div class="text-center md:text-left">
+              <div class="text-5xl font-bold text-gold-500 mb-2">$47</div>
+              <div class="text-gray-300 line-through">Regular Price: $97</div>
+              <div class="text-sm text-gray-400 mt-2">Save $50 (51% off)</div>
+            </div>
+            
+            <div class="bg-white bg-opacity-10 rounded-xl p-6 text-center">
+              <div class="text-gold-500 font-bold mb-2">BONUS INCLUDED</div>
+              <div class="text-lg">Private Community Access</div>
+              <div class="text-sm text-gray-300">Connect with others on the same journey</div>
+            </div>
+          </div>
+          
+          <div class="bg-black bg-opacity-30 rounded-xl p-6 mb-8">
+            <h3 class="text-xl font-bold mb-4 text-center">What You'll Receive:</h3>
+            <div class="grid md:grid-cols-2 gap-4">
+              <div class="flex items-center">
+                <i class="fas fa-check-circle text-gold-500 mr-3"></i>
+                <span>From Fog to Crystal Clarity (42 pages)</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-check-circle text-gold-500 mr-3"></i>
+                <span>The Anxiety Antidote (38 pages)</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-check-circle text-gold-500 mr-3"></i>
+                <span>Sacred Sleep & Lucid Dreams (45 pages)</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-check-circle text-gold-500 mr-3"></i>
+                <span>Intuition Unleashed (36 pages)</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-check-circle text-gold-500 mr-3"></i>
+                <span>Quantum Manifestation (52 pages)</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-check-circle text-gold-500 mr-3"></i>
+                <span>Private Community Access</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="text-center mb-8">
+            <a href="https://cerebralshift.gumroad.com/l/unlockyourmind/pinealmastery" class="inline-block bg-gold-500 text-indigo-950 font-bold py-4 px-12 rounded-full text-lg hover:bg-gold-600 transition glow-button">
+              Begin Your Awakening Now
+            </a>
+            <p class="text-sm text-gray-300 mt-4">
+              <i class="fas fa-lock mr-2"></i> Secure checkout • Instant access • 60-day money-back guarantee
+            </p>
+          </div>
+          
+          <div class="text-center text-sm text-gray-400">
+            <p>This is a one-time payment. No subscriptions. No hidden fees.</p>
+            <p class="mt-2">If you don't experience a profound transformation, email us within 60 days for a full refund.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-12 text-center">
+        <p class="text-lg text-gray-700 mb-6">
+          The question isn't whether you can afford to invest in this journey. 
+          The question is whether you can afford not to.
+        </p>
+        <div class="bg-indigo-50 rounded-xl p-6 max-w-2xl mx-auto">
+          <h4 class="font-bold text-indigo-950 mb-2">Still Have Questions?</h4>
+          <p class="text-gray-600 mb-4">
+            Download our free guide "3 Pineal Awakening Secrets" to experience a taste of what's possible.
+          </p>
+          <a href="https://cerebralshift.gumroad.com/l/knowmore/free" class="inline-block text-indigo-950 font-medium hover:underline">
+            Get the Free Guide
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final Section -->
+  <section class="py-20 px-6 hero-gradient text-white">
+    <div class="container mx-auto text-center max-w-3xl">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6">Your Awakening Awaits</h2>
+      <p class="text-xl mb-8">
+        Every journey begins with a single step. This is yours. The path is clear. The guides are ready. 
+        The only question left is... are you?
+      </p>
+      
+      <div class="bg-white bg-opacity-10 backdrop-filter backdrop-blur-sm rounded-xl p-8 mb-8">
+        <p class="text-lg italic mb-4">
+          "I never imagined that something so small could change everything. But it did. 
+          Not just my mind—my entire reality. This isn't just information. It's transformation."
+        </p>
+        <p class="text-gold-300">- From the journal of a seeker</p>
+      </div>
+      
+      <a href="https://cerebralshift.gumroad.com/l/unlockyourmind/pinealmastery" class="inline-block bg-gold-500 text-indigo-950 font-bold py-4 px-12 rounded-full text-lg hover:bg-gold-600 transition glow-button">
+        Begin Your Journey Today
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-indigo-950 text-white py-8 px-6">
+    <div class="container mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-4 md:mb-0">
+          <div class="flex items-center space-x-2">
+            <i class="fas fa-brain text-gold-500 text-2xl"></i>
+            <span class="font-bold">The Pineal Journey</span>
+          </div>
+          <p class="text-sm text-gray-400 mt-2">© 2023 Awakening Collective. All rights reserved.</p>
+        </div>
+        <div class="flex space-x-6">
+          <a href="#" class="hover:text-gold-500 transition">Terms</a>
+          <a href="#" class="hover:text-gold-500 transition">Privacy</a>
+          <a href="#" class="hover:text-gold-500 transition">Contact</a>
+        </div>
+      </div>
+      <div class="mt-8 pt-6 border-t border-gray-800 text-center text-sm text-gray-400">
+        <p>These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. Results may vary from person to person.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Fade in animation on scroll
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in').forEach(el => {
+      observer.observe(el);
+    });
+
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
